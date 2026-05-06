@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:id="@+id/nav_home" android:title="Дом" android:icon="@android:drawable/ic_menu_agenda" />
-    <item android:id="@+id/nav_stats" android:title="Статистика" android:icon="@android:drawable/ic_menu_sort_by_size" />
+    <item
+        android:id="@+id/nav_home"
+        android:title="Главная"
+        android:icon="@drawable/ic_home" />
+    <item
+        android:id="@+id/nav_stats"
+        android:title="История"
+        android:icon="@drawable/ic_history" />
 </menu>

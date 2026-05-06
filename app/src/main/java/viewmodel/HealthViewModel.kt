@@ -14,4 +14,14 @@ class HealthViewModel(application: Application) : AndroidViewModel(application) 
             dao.insert(record)
         }
     }
+    fun deleteRecord(record: HealthRecord) {
+        viewModelScope.launch {
+            dao.delete(record)
+        }
+    }
+    fun updateRecord(record: HealthRecord) {
+        viewModelScope.launch {
+            dao.update(record)
+        }
+    }
 }
